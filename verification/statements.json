@@ -1,0 +1,85 @@
+{
+  "schema": 1,
+  "statements": [
+    {
+      "declaration": "OrthosymplecticComparator.bessel_law",
+      "signature": "theorem bessel_law : BesselLawExists ∧ BesselOrderedLaw",
+      "signature_token_sha256": "52b10540b225a4f4780714212bae6e2b0b615324910aca9be92462c62a8f0a3e",
+      "proof_status": "proved",
+      "external_mathematical_hypotheses": []
+    },
+    {
+      "declaration": "OrthosymplecticComparator.lemma1_6_usp",
+      "signature": "theorem lemma1_6_usp : USpLemma1_6",
+      "signature_token_sha256": "b513d9a25f11ed04d2996789e59f8eba320cc5e8cd38820cd9a001cd068f353d",
+      "proof_status": "proved",
+      "external_mathematical_hypotheses": []
+    },
+    {
+      "declaration": "OrthosymplecticComparator.lemma1_6_so",
+      "signature": "theorem lemma1_6_so : SOLemma1_6",
+      "signature_token_sha256": "b61b7bb2960fdbe01ecbafc32777965ecc57082350d71c1486151f6e58a3e10c",
+      "proof_status": "proved",
+      "external_mathematical_hypotheses": []
+    },
+    {
+      "declaration": "OrthosymplecticComparator.theorem1_3_usp",
+      "signature": "theorem theorem1_3_usp : USpTheorem1_3",
+      "signature_token_sha256": "43b6d81600de06027ba7b9596d9b45219c39e85ae1c0619ba53c9f8722f80a58",
+      "proof_status": "proved",
+      "external_mathematical_hypotheses": []
+    },
+    {
+      "declaration": "OrthosymplecticComparator.theorem1_3_so",
+      "signature": "theorem theorem1_3_so : SOTheorem1_3",
+      "signature_token_sha256": "63372dbe9ca5a07fc0a855818d3401ddfc24b69318cd291d10fd857570779885",
+      "proof_status": "proved",
+      "external_mathematical_hypotheses": []
+    },
+    {
+      "declaration": "OrthosymplecticComparator.distinguished_sigma",
+      "signature": "theorem distinguished_sigma :\n    ∃ σ : ℝ → ℝ → ℝ, Theorem1_5For σ ∧\n      (∀ a b : ℝ, 0 < a → -1 < b →\n        ∃ δ ∈ Ioo (0 : ℝ) 1, ∃ K > (0 : ℝ), ∃ N₀ > 0, ∀ N ≥ N₀, ∀ z ∈ Ioc 0 δ,\n          |jacobiLaplaceAtHalf N a b z /\n            Real.exp (∫ x in (0 : ℝ)..z, (σ a x + x) / x) - 1| ≤ K / (N : ℝ)) ∧\n      Proposition1_8 σ ∧ Proposition1_9 σ ∧ Proposition1_10 σ",
+      "signature_token_sha256": "35d50e0b4190d53cc9c63c643e608689aebda620d1a1b9221d53935f16406724",
+      "proof_status": "proved",
+      "external_mathematical_hypotheses": []
+    },
+    {
+      "declaration": "OrthosymplecticComparator.proposition1_11",
+      "signature": "theorem proposition1_11 : Proposition1_11",
+      "signature_token_sha256": "916b65541b6132616f11a2be086d18de2be14fb99dd523776b500b48a89f93f5",
+      "proof_status": "proved",
+      "external_mathematical_hypotheses": []
+    },
+    {
+      "declaration": "OrthosymplecticComparator.lemma5_1",
+      "signature": "theorem lemma5_1 : JacobiDiagonalBounds ∧ BesselDiagonalBounds",
+      "signature_token_sha256": "320961f2e18d38a2dd26951e474c26448874372fd1c9afc56af3e35254433ba3",
+      "proof_status": "proved",
+      "external_mathematical_hypotheses": []
+    },
+    {
+      "declaration": "OrthosymplecticComparator.jacobi_hard_edge_kernel",
+      "signature": "theorem jacobi_hard_edge_kernel : JacobiHardEdgeKernelLimit",
+      "signature_token_sha256": "56093e090618be847209a990027f82876152338ef99a27a85c07a85627b209ee",
+      "proof_status": "proved",
+      "external_mathematical_hypotheses": []
+    },
+    {
+      "declaration": "OrthosymplecticComparator.lemma6_2",
+      "signature": "theorem lemma6_2 {Ω : Type*} [MeasurableSpace Ω]\n    {μ : Measure Ω} [IsFiniteMeasure μ] {Y : Ω → ℝ} (hY : Measurable Y)\n    (hY₀ : ∀ᵐ ω ∂μ, 0 < Y ω) (h : ℂ) (n : ℕ) (hn : h.re < n)\n    (hAbs : let L := fun z : ℝ => ∫ ω, Real.exp (-z * Y ω) ∂μ\n      IntegrableOn (fun z : ℝ => Real.rpow z ((n : ℝ) - h.re - 1) *\n        |iteratedDeriv n L z|) (Ioi 0)) :\n    let L := fun z : ℝ => ∫ ω, Real.exp (-z * Y ω) ∂μ\n    let pow := fun (x : ℝ) (w : ℂ) =>\n      if 0 < x then Complex.exp ((Real.log x : ℂ) * w) else if w = 0 then 1 else 0\n    let f := fun z : ℝ => pow z ((n : ℂ) - h - 1) * ((iteratedDeriv n L z : ℝ) : ℂ)\n    Integrable (fun ω => pow (Y ω) h) μ ∧ IntegrableOn f (Ioi 0) ∧\n      (∫ ω, pow (Y ω) h ∂μ) =\n        (-1 : ℂ) ^ n / Complex.Gamma ((n : ℂ) - h) * (∫ z in Ioi 0, f z)",
+      "signature_token_sha256": "315dfaa0870cba8430662e4d657d28bb1ba22394dde9001a48ce18668d7742cd",
+      "proof_status": "proved",
+      "external_mathematical_hypotheses": [
+        "measurable almost surely positive statistic on a finite measure",
+        "n > Re h",
+        "weighted absolute integrability of the n-th transform derivative"
+      ]
+    }
+  ],
+  "combined_production_export": "PainleveOrthogonalSymplectic.mainStatements",
+  "combined_production_type": "PainleveOrthogonalSymplectic.MainStatements",
+  "defining_sources": [
+    "PainleveOrthogonalSymplectic/Statements.lean",
+    "PainleveOrthogonalSymplectic/LaplaceMoment.lean"
+  ]
+}

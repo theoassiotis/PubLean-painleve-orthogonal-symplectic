@@ -1,0 +1,34 @@
+Selected lines from 5426 captured lines.
+command: timeout --kill-after=30s 30m docker run --rm --network none --user 1000:1000 --security-opt seccomp=unconfined --security-opt systempaths=unconfined --mount type=bind\,src=<isolated-checkout>\,dst=<isolated-checkout>\,readonly --mount type=bind\,src=<isolated-checkout>/.lake\,dst=<isolated-checkout>/.lake --mount type=bind\,src=<lean-prefix>\,dst=<lean-prefix>\,readonly --workdir <isolated-checkout> --env PATH=<lean-prefix>/bin:/usr/bin:/bin sha256:705f730428d203dbe79467beb350302ede59d2e27068138eb3641a8df01981b6 taskset -c 0\,1 lake comparator --config=ComparatorChecks/main.json --paranoid
+Resolving dependencies
+Building ComparatorChecks.Challenge
+⚠ [3454/3454] Built ComparatorChecks.Challenge (5.4s)
+warning: ComparatorChecks/Challenge.lean:10:8: declaration uses `sorry`
+warning: ComparatorChecks/Challenge.lean:13:8: declaration uses `sorry`
+warning: ComparatorChecks/Challenge.lean:16:8: declaration uses `sorry`
+warning: ComparatorChecks/Challenge.lean:19:8: declaration uses `sorry`
+warning: ComparatorChecks/Challenge.lean:22:8: declaration uses `sorry`
+warning: ComparatorChecks/Challenge.lean:26:8: declaration uses `sorry`
+warning: ComparatorChecks/Challenge.lean:35:8: declaration uses `sorry`
+warning: ComparatorChecks/Challenge.lean:38:8: declaration uses `sorry`
+warning: ComparatorChecks/Challenge.lean:41:8: declaration uses `sorry`
+Build completed successfully (3454 jobs).
+Exporting #[Quot, Quot.mk, Quot.lift, Quot.ind, OrthosymplecticComparator.bessel_law, OrthosymplecticComparator.lemma1_6_usp, OrthosymplecticComparator.lemma1_6_so, OrthosymplecticComparator.theorem1_3_usp, OrthosymplecticComparator.theorem1_3_so, OrthosymplecticComparator.distinguished_sigma, OrthosymplecticComparator.proposition1_11, propext, Quot.sound, Classical.choice, Nat.add, Nat.sub, Nat.mul, Nat.pow, Nat.gcd, Nat.div, Nat.mod, Nat.beq, Nat.ble, Nat.land, Nat.lor, Nat.xor, Nat.shiftLeft, Nat.shiftRight, String.ofList, Char.ofNat, List, eagerReduce, Nat, String, String.mk, Char, optParam, autoParam, semiOutParam, outParam] from ComparatorChecks.Challenge
+Building ComparatorChecks.Solution
+✔ [6621/6621] Built ComparatorChecks.Solution (5.2s)
+Build completed successfully (6621 jobs).
+Exporting #[Quot, Quot.mk, Quot.lift, Quot.ind, OrthosymplecticComparator.bessel_law, OrthosymplecticComparator.lemma1_6_usp, OrthosymplecticComparator.lemma1_6_so, OrthosymplecticComparator.theorem1_3_usp, OrthosymplecticComparator.theorem1_3_so, OrthosymplecticComparator.distinguished_sigma, OrthosymplecticComparator.proposition1_11, propext, Quot.sound, Classical.choice, Nat.add, Nat.sub, Nat.mul, Nat.pow, Nat.gcd, Nat.div, Nat.mod, Nat.beq, Nat.ble, Nat.land, Nat.lor, Nat.xor, Nat.shiftLeft, Nat.shiftRight, String.ofList, Char.ofNat, List, eagerReduce, Nat, String, String.mk, Char, optParam, autoParam, semiOutParam, outParam] from ComparatorChecks.Solution
+Running Lean paranoid kernel on solution
+Lean paranoid kernel accepts the solution
+Running lean4lean kernel on solution
+lean4lean kernel accepts the solution
+Running nanoda kernel on solution
+nanoda kernel accepts the solution
+Running con-leche kernel on solution
+con-leche kernel accepts the solution
+Running con-ron kernel on solution
+con-ron kernel accepts the solution
+Running Lean default kernel on solution
+Lean default kernel accepts the solution
+Your solution is okay!
+elapsed seconds: 1249.741

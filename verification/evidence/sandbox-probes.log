@@ -1,0 +1,27 @@
+Linux initial host invocation
+  lake comparator --config=ComparatorChecks/main.json
+  exit 1
+  Resolving dependencies
+  bwrap: setting up uid map: Read-only file system
+  error: Child exited with 1
+
+Rootless Docker with defaults, namespace probe
+  docker run --rm --network none <probe-image> bwrap --unshare-user --unshare-net --ro-bind / / /bin/true
+  exit 1
+  bwrap: No permissions to create new namespace, likely because the kernel does not allow non-privileged user namespaces.
+
+Rootless Docker with runsc, namespace probe
+  docker run --rm --network none --runtime=runsc <probe-image> bwrap --unshare-user --unshare-net --ro-bind / / /bin/true
+  exit 1
+  bwrap: loopback: Failed RTM_NEWADDR: No child processes
+
+Rootless Docker with seccomp=unconfined, Comparator Laplace probe
+  lake comparator --config=ComparatorChecks/laplace.json
+  exit 1
+  bwrap: Can't mount proc on /newroot/proc: Operation not permitted
+
+Rootless Docker with seccomp=unconfined and systempaths=unconfined, Comparator Laplace probe
+  lake comparator --config=ComparatorChecks/laplace.json
+  exit 0
+  Lean default kernel accepts the solution
+  Your solution is okay!

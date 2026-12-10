@@ -1,0 +1,26 @@
+Selected lines from 31 captured lines.
+command: timeout --kill-after=30s 30m docker run --rm --network none --user 1000:1000 --security-opt seccomp=unconfined --security-opt systempaths=unconfined --mount type=bind\,src=<isolated-checkout>\,dst=<isolated-checkout>\,readonly --mount type=bind\,src=<isolated-checkout>/.lake\,dst=<isolated-checkout>/.lake --mount type=bind\,src=<lean-prefix>\,dst=<lean-prefix>\,readonly --workdir <isolated-checkout> --env PATH=<lean-prefix>/bin:/usr/bin:/bin sha256:705f730428d203dbe79467beb350302ede59d2e27068138eb3641a8df01981b6 taskset -c 0\,1 lake comparator --config=ComparatorChecks/laplace.json --paranoid
+Resolving dependencies
+Building ComparatorChecks.ChallengeLaplace
+⚠ [3217/3217] Built ComparatorChecks.ChallengeLaplace (5.3s)
+warning: ComparatorChecks/ChallengeLaplace.lean:11:8: declaration uses `sorry`
+Build completed successfully (3217 jobs).
+Exporting #[Quot, Quot.mk, Quot.lift, Quot.ind, OrthosymplecticComparator.lemma6_2, propext, Quot.sound, Classical.choice, Nat.add, Nat.sub, Nat.mul, Nat.pow, Nat.gcd, Nat.div, Nat.mod, Nat.beq, Nat.ble, Nat.land, Nat.lor, Nat.xor, Nat.shiftLeft, Nat.shiftRight, String.ofList, Char.ofNat, List, eagerReduce, Nat, String, String.mk, Char, optParam, autoParam, semiOutParam, outParam] from ComparatorChecks.ChallengeLaplace
+Building ComparatorChecks.SolutionLaplace
+✔ [3218/3218] Built ComparatorChecks.SolutionLaplace (2.4s)
+Build completed successfully (3218 jobs).
+Exporting #[Quot, Quot.mk, Quot.lift, Quot.ind, OrthosymplecticComparator.lemma6_2, propext, Quot.sound, Classical.choice, Nat.add, Nat.sub, Nat.mul, Nat.pow, Nat.gcd, Nat.div, Nat.mod, Nat.beq, Nat.ble, Nat.land, Nat.lor, Nat.xor, Nat.shiftLeft, Nat.shiftRight, String.ofList, Char.ofNat, List, eagerReduce, Nat, String, String.mk, Char, optParam, autoParam, semiOutParam, outParam] from ComparatorChecks.SolutionLaplace
+Running Lean paranoid kernel on solution
+Lean paranoid kernel accepts the solution
+Running lean4lean kernel on solution
+lean4lean kernel accepts the solution
+Running nanoda kernel on solution
+nanoda kernel accepts the solution
+Running con-leche kernel on solution
+con-leche kernel accepts the solution
+Running con-ron kernel on solution
+con-ron kernel accepts the solution
+Running Lean default kernel on solution
+Lean default kernel accepts the solution
+Your solution is okay!
+elapsed seconds: 260.540

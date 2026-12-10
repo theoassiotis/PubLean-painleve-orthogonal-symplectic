@@ -1,0 +1,25 @@
+import ComparatorChecks.Solution
+import ComparatorChecks.SolutionLaplace
+
+#check OrthosymplecticComparator.bessel_law
+#print axioms OrthosymplecticComparator.bessel_law
+#check OrthosymplecticComparator.lemma1_6_usp
+#print axioms OrthosymplecticComparator.lemma1_6_usp
+#check OrthosymplecticComparator.lemma1_6_so
+#print axioms OrthosymplecticComparator.lemma1_6_so
+#check OrthosymplecticComparator.theorem1_3_usp
+#print axioms OrthosymplecticComparator.theorem1_3_usp
+#check OrthosymplecticComparator.theorem1_3_so
+#print axioms OrthosymplecticComparator.theorem1_3_so
+#check OrthosymplecticComparator.distinguished_sigma
+#print axioms OrthosymplecticComparator.distinguished_sigma
+#check OrthosymplecticComparator.proposition1_11
+#print axioms OrthosymplecticComparator.proposition1_11
+#check OrthosymplecticComparator.lemma5_1
+#print axioms OrthosymplecticComparator.lemma5_1
+#check OrthosymplecticComparator.jacobi_hard_edge_kernel
+#print axioms OrthosymplecticComparator.jacobi_hard_edge_kernel
+#check OrthosymplecticComparator.lemma6_2
+#print axioms OrthosymplecticComparator.lemma6_2
+example : PainleveOrthogonalSymplectic.MainStatements :=
+  PainleveOrthogonalSymplectic.mainStatements

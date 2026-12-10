@@ -1,0 +1,5 @@
+Command taskset -c 2 lake env lean --trust=0 LaplaceSolutionAxioms.lean
+import ComparatorChecks.SolutionLaplace
+#print axioms OrthosymplecticComparator.lemma6_2
+'OrthosymplecticComparator.lemma6_2' depends on axioms: [propext, Classical.choice, Quot.sound]
+Exit status 0

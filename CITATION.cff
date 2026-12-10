@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "Please cite the mathematical paper and this formalisation."
+title: "Painlevé representations for orthogonal and symplectic joint moments"
+type: software
+license: Apache-2.0
+abstract: "Lean 4 formalisation of the main joint-moment and Painlevé representations, with explicit scaling conventions."
+references:
+  - type: article
+    title: "Painlevé representations for joint moments of characteristic polynomials from the orthogonal and unitary symplectic groups"
+    authors:
+      - family-names: Assiotis
+        given-names: Theo
+      - family-names: Bothner
+        given-names: Thomas
+      - family-names: Keating
+        given-names: Jonathan
+      - family-names: Simm
+        given-names: Nicholas
+      - family-names: Wei
+        given-names: Fei
+    year: 2026
+    url: "https://arxiv.org/abs/2610.29947v1"

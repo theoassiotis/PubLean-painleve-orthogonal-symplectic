@@ -1,0 +1,12 @@
+Command taskset -c 2 lake env lean --trust=0 MainSolutionAxioms.lean
+Input import ComparatorChecks.Solution, then #print axioms for each name in main.json and support.json.
+'OrthosymplecticComparator.bessel_law' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrthosymplecticComparator.lemma1_6_usp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrthosymplecticComparator.lemma1_6_so' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrthosymplecticComparator.theorem1_3_usp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrthosymplecticComparator.theorem1_3_so' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrthosymplecticComparator.distinguished_sigma' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrthosymplecticComparator.proposition1_11' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrthosymplecticComparator.lemma5_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrthosymplecticComparator.jacobi_hard_edge_kernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+Exit status 0

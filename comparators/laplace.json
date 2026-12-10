@@ -1,0 +1,12 @@
+{
+  "challenge_module": "ComparatorChecks.ChallengeLaplace",
+  "solution_module": "ComparatorChecks.SolutionLaplace",
+  "theorem_names": [
+    "OrthosymplecticComparator.lemma6_2"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

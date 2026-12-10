@@ -1,0 +1,18 @@
+{
+  "challenge_module": "ComparatorChecks.Challenge",
+  "solution_module": "ComparatorChecks.Solution",
+  "theorem_names": [
+    "OrthosymplecticComparator.bessel_law",
+    "OrthosymplecticComparator.lemma1_6_usp",
+    "OrthosymplecticComparator.lemma1_6_so",
+    "OrthosymplecticComparator.theorem1_3_usp",
+    "OrthosymplecticComparator.theorem1_3_so",
+    "OrthosymplecticComparator.distinguished_sigma",
+    "OrthosymplecticComparator.proposition1_11"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

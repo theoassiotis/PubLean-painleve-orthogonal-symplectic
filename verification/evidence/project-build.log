@@ -1,0 +1,4 @@
+Selected lines from 5538 captured lines.
+command: taskset -c 0\,1 lake build
+Build completed successfully (6733 jobs).
+elapsed seconds: 5.176

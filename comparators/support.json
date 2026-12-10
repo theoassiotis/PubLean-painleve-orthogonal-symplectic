@@ -1,0 +1,13 @@
+{
+  "challenge_module": "ComparatorChecks.Challenge",
+  "solution_module": "ComparatorChecks.Solution",
+  "theorem_names": [
+    "OrthosymplecticComparator.lemma5_1",
+    "OrthosymplecticComparator.jacobi_hard_edge_kernel"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

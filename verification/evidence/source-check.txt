@@ -1,0 +1,20 @@
+Source preparation checks, 10 December 2026
+Command
+  PYTHONDONTWRITEBYTECODE=1 python3 verification/check.py
+Exit status 0
+
+Validated file inventory and hashes, Lean source fingerprints, local import
+availability, all 15 bundled package mappings, nine exact public dependency
+pins, ten challenge/solution statement contracts and local documentation links.
+
+The lexical preservation comparison covered all copied mathematical Lean
+sources. The two designated challenge modules contain exactly ten intentional
+placeholders. The scan found none in the bundled production sources.
+
+Shell entry points passed bash -n. CITATION.cff parsed as YAML and identifies
+Apache-2.0. The targeted content scan checks private repository URLs, workstation paths,
+internal workflow wording, instruction collections and automation files.
+Its coverage is pattern-based and does not certify every prose passage.
+
+These are source preparation checks. A build, Comparator run and standalone
+kernel replay of the packaged snapshot have not been performed.
