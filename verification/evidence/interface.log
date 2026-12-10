@@ -1,0 +1,51 @@
+Command: lake env lean verification/Check.lean
+OrthosymplecticComparator.bessel_law : SymplecticOrthogonal.BesselLawExists ∧ SymplecticOrthogonal.BesselOrderedLaw
+'OrthosymplecticComparator.bessel_law' depends on axioms: [propext, Classical.choice, Quot.sound]
+OrthosymplecticComparator.lemma1_6_usp : PainleveOrthogonalSymplectic.USpLemma1_6
+'OrthosymplecticComparator.lemma1_6_usp' depends on axioms: [propext, Classical.choice, Quot.sound]
+OrthosymplecticComparator.lemma1_6_so : PainleveOrthogonalSymplectic.SOLemma1_6
+'OrthosymplecticComparator.lemma1_6_so' depends on axioms: [propext, Classical.choice, Quot.sound]
+OrthosymplecticComparator.theorem1_3_usp : PainleveOrthogonalSymplectic.USpTheorem1_3
+'OrthosymplecticComparator.theorem1_3_usp' depends on axioms: [propext, Classical.choice, Quot.sound]
+OrthosymplecticComparator.theorem1_3_so : PainleveOrthogonalSymplectic.SOTheorem1_3
+'OrthosymplecticComparator.theorem1_3_so' depends on axioms: [propext, Classical.choice, Quot.sound]
+OrthosymplecticComparator.distinguished_sigma :
+  ∃ σ,
+    PainleveOrthogonalSymplectic.Theorem1_5For σ ∧
+      (∀ (a b : ℝ),
+          0 < a →
+            -1 < b →
+              ∃ δ ∈ Set.Ioo 0 1,
+                ∃ K > 0,
+                  ∃ N₀ > 0,
+                    ∀ N ≥ N₀,
+                      ∀ z ∈ Set.Ioc 0 δ,
+                        |PainleveOrthogonalSymplectic.jacobiLaplaceAtHalf N a b z /
+                                Real.exp (∫ (x : ℝ) in 0..z, (σ a x + x) / x) -
+                              1| ≤
+                          K / ↑N) ∧
+        PainleveOrthogonalSymplectic.Proposition1_8 σ ∧
+          PainleveOrthogonalSymplectic.Proposition1_9 σ ∧ PainleveOrthogonalSymplectic.Proposition1_10 σ
+'OrthosymplecticComparator.distinguished_sigma' depends on axioms: [propext, Classical.choice, Quot.sound]
+OrthosymplecticComparator.proposition1_11 : PainleveOrthogonalSymplectic.Proposition1_11
+'OrthosymplecticComparator.proposition1_11' depends on axioms: [propext, Classical.choice, Quot.sound]
+OrthosymplecticComparator.lemma5_1 :
+  PainleveOrthogonalSymplectic.JacobiDiagonalBounds ∧ PainleveOrthogonalSymplectic.BesselDiagonalBounds
+'OrthosymplecticComparator.lemma5_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+OrthosymplecticComparator.jacobi_hard_edge_kernel : PainleveOrthogonalSymplectic.JacobiHardEdgeKernelLimit
+'OrthosymplecticComparator.jacobi_hard_edge_kernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+OrthosymplecticComparator.lemma6_2.{u_1} {Ω : Type u_1} [MeasurableSpace Ω] {μ : MeasureTheory.Measure Ω}
+  [MeasureTheory.IsFiniteMeasure μ] {Y : Ω → ℝ} (hY : Measurable Y) (hY₀ : ∀ᵐ (ω : Ω) ∂μ, 0 < Y ω) (h : ℂ) (n : ℕ)
+  (hn : h.re < ↑n)
+  (hAbs :
+    have L := fun z => ∫ (ω : Ω), Real.exp (-z * Y ω) ∂μ;
+    MeasureTheory.IntegrableOn (fun z => z.rpow (↑n - h.re - 1) * |iteratedDeriv n L z|) (Set.Ioi 0)
+      MeasureTheory.volume) :
+  have L := fun z => ∫ (ω : Ω), Real.exp (-z * Y ω) ∂μ;
+  have pow := fun x w => if 0 < x then Complex.exp (↑(Real.log x) * w) else if w = 0 then 1 else 0;
+  have f := fun z => pow z (↑n - h - 1) * ↑(iteratedDeriv n L z);
+  MeasureTheory.Integrable (fun ω => pow (Y ω) h) μ ∧
+    MeasureTheory.IntegrableOn f (Set.Ioi 0) MeasureTheory.volume ∧
+      ∫ (ω : Ω), pow (Y ω) h ∂μ = (-1) ^ n / Complex.Gamma (↑n - h) * ∫ (z : ℝ) in Set.Ioi 0, f z
+'OrthosymplecticComparator.lemma6_2' depends on axioms: [propext, Classical.choice, Quot.sound]
+elapsed_seconds 5.317

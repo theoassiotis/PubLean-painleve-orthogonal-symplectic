@@ -10,6 +10,7 @@ Use Lean 4.35.0 and the committed dependency manifest.
 
 ```bash
 lake build
+lake build ComparatorChecks
 python3 verification/check.py
 lake env lean verification/Check.lean
 bash scripts/verify-comparator.sh native /tmp/orthosymplectic-evidence

@@ -1,0 +1,32 @@
+Command: lake env lean verification/Check.lean
+verification/Check.lean:1:0: error: unknown module prefix 'ComparatorChecks'
+
+No directory 'ComparatorChecks' or file 'ComparatorChecks.olean' in the search path entries:
+<checkout>/vendor/matrixBougerol/.lake/build/lib/lean
+<checkout>/vendor/lean-orbital-beta/.lake/build/lib/lean
+<checkout>/vendor/leanInterlacingDiffusions/.lake/build/lib/lean
+<checkout>/vendor/huaPickrellDiffusions/.lake/build/lib/lean
+<checkout>/vendor/orbitalBetaRandomEntireCompat/compat/random-entire/.lake/build/lib/lean
+<checkout>/.lake/packages/Cli/.lake/build/lib/lean
+<checkout>/vendor/cauchyMoments/.lake/build/lib/lean
+<checkout>/vendor/jointMoments/.lake/build/lib/lean
+<checkout>/vendor/laguerrePilot/.lake/build/lib/lean
+<checkout>/vendor/SineBetaBKT/.lake/build/lib/lean
+<checkout>/vendor/leanISDE/.lake/build/lib/lean
+<checkout>/.lake/packages/batteries/.lake/build/lib/lean
+<checkout>/.lake/packages/Qq/.lake/build/lib/lean
+<checkout>/.lake/packages/aesop/.lake/build/lib/lean
+<checkout>/.lake/packages/proofwidgets/.lake/build/lib/lean
+<checkout>/.lake/packages/importGraph/.lake/build/lib/lean
+<checkout>/.lake/packages/LeanSearchClient/.lake/build/lib/lean
+<checkout>/.lake/packages/plausible/.lake/build/lib/lean
+<checkout>/vendor/lean-inverse-Wishart/.lake/build/lib/lean
+<checkout>/vendor/exchangeableArrays/.lake/build/lib/lean
+<checkout>/vendor/distinguishedPainleve/.lake/build/lib/lean
+<checkout>/vendor/lean-symplectic-orthogonal/vendor/bailey-keating/.lake/build/lib/lean
+<checkout>/.lake/packages/mathlib/.lake/build/lib/lean
+<checkout>/vendor/lean-symplectic-orthogonal/.lake/build/lib/lean
+<checkout>/.lake/build/lib/lean
+<lean-prefix>/lib/lean
+<lean-prefix>/lib/lean
+elapsed_seconds 1.342

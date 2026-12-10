@@ -1,0 +1,75 @@
+{
+  "tested_source_commit": "e9b4e014671050945bf13ee169d50e04107cc04b",
+  "platform": "Linux",
+  "architecture": "x86_64",
+  "lean_toolchain": "leanprover/lean4:v4.35.0",
+  "manifest_sha256": "e26779c723742f14bf23362b9a3e71db0576325543d54a9197ace67275c2498b",
+  "mathematical_source_sha256": "50b3de561290342e9aab7d9d30a65b6e1078dea1a88a938ee475f31c10b0d5c4",
+  "public_packages": [
+    {
+      "package": "mathlib",
+      "revision": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+      "public_build_cache": true
+    },
+    {
+      "package": "plausible",
+      "revision": "dfa4f38190d07c37e315953e08b90fe2d95b3c24",
+      "public_build_cache": true
+    },
+    {
+      "package": "LeanSearchClient",
+      "revision": "d6b4c7be5be75ec4917c873ac50c756dc1436372",
+      "public_build_cache": true
+    },
+    {
+      "package": "importGraph",
+      "revision": "a41f0e9a4dea23188ea9cc1c41ac9f8bbafe0b93",
+      "public_build_cache": true
+    },
+    {
+      "package": "proofwidgets",
+      "revision": "df72b022e558978a1c50264cfc4d7fec86fa8e04",
+      "public_build_cache": true
+    },
+    {
+      "package": "aesop",
+      "revision": "4a174c490d8707121c4a9290800489f105d85e07",
+      "public_build_cache": true
+    },
+    {
+      "package": "Qq",
+      "revision": "dce0ad79c486cb1fb504af04f953c3466b0c6db8",
+      "public_build_cache": true
+    },
+    {
+      "package": "batteries",
+      "revision": "66e469188fe07963e5cf666c7d4433f45b8131c5",
+      "public_build_cache": true
+    },
+    {
+      "package": "Cli",
+      "revision": "c24fe6078c630e89b489bffe59b3e20ac30d12c8",
+      "public_build_cache": false
+    }
+  ],
+  "bundled_companion_initial_olean_count": 0,
+  "cpu_affinity": "0,1",
+  "lean_num_threads": 2,
+  "build_command": "taskset -c 0,1 lake --no-cache build",
+  "lean_commit": "eb6cafb7290e8bd5f2937522d8d804f58f02bafc",
+  "build_exit": 0,
+  "build_jobs": 6733,
+  "build_elapsed_seconds": 4577.25,
+  "owned_lean_modules": 262,
+  "verification_library_build_exit": 0,
+  "interface_exit": 0,
+  "interface_axiom_queries": 10,
+  "interface_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "lean_build_inputs_unchanged_from_tested_commit": true,
+  "checker_sha256": "a66a563fa7ccde9ef9be0102be4522e44cf87c23a62f4aaa5ee9c630d768436f",
+  "lean_search_paths_confined_to_checkout_and_toolchain": true
+}

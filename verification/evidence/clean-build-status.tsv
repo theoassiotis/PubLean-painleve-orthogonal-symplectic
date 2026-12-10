@@ -1,0 +1,7 @@
+resolve-dependencies	0
+clean-build	0
+source-validation-initial	1
+verification-library-build	0
+interface-before-library-build	1
+interface	0
+source-validation	0

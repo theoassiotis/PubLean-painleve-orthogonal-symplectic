@@ -74,6 +74,8 @@ def validate():
             assert path.resolve().is_relative_to(ROOT) and path.is_dir(), package
             assert (path / package["configFile"]).is_file(), package
     for config in ROOT.rglob("lakefile.toml"):
+        if {".lake", ".git"}.intersection(config.relative_to(ROOT).parts):
+            continue
         data = tomllib.loads(config.read_text())
         for req in data.get("require", []):
             if "path" in req:

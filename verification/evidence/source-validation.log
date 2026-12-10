@@ -1,0 +1,4 @@
+Command: python3 verification/check.py
+PASS — 4002 file hashes, 3913 Lean sources, 15 local packages, 9 external pins, 10 statement contracts, 31 documentation links.
+Source checks only. No Lean build, comparator or standalone kernel replay executed.
+elapsed_seconds 34.550

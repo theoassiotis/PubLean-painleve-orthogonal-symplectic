@@ -1,0 +1,9 @@
+Command: python3 verification/check.py
+Traceback (most recent call last):
+  File "<checkout>/verification/check.py", line 114, in <module>
+    validate()
+  File "<checkout>/verification/check.py", line 84, in validate
+    assert req["name"] in pins and req["rev"] == pins[req["name"]], (config, req)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: (PosixPath('<checkout>/.lake/packages/aesop/lakefile.toml'), {'name': 'batteries', 'scope': 'leanprover-community', 'rev': 'v4.35.0'})
+elapsed_seconds 37.608
